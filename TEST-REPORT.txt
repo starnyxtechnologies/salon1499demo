@@ -1,0 +1,18 @@
+Browser tests used inline CSS, JS, and data-URI SVG assets because local and external page navigation is blocked by the environment. URL query parameters were simulated.
+320px index.html: no horizontal overflow, all images loaded, section count valid
+320px services.html: no horizontal overflow, all images loaded, section count valid
+320px gallery.html: no horizontal overflow, all images loaded, section count valid
+390px index.html: no horizontal overflow, all images loaded, section count valid
+390px services.html: no horizontal overflow, all images loaded, section count valid
+390px gallery.html: no horizontal overflow, all images loaded, section count valid
+768px index.html: no horizontal overflow, all images loaded, section count valid
+768px services.html: no horizontal overflow, all images loaded, section count valid
+768px gallery.html: no horizontal overflow, all images loaded, section count valid
+1024px index.html: no horizontal overflow, all images loaded, section count valid
+1024px services.html: no horizontal overflow, all images loaded, section count valid
+1024px gallery.html: no horizontal overflow, all images loaded, section count valid
+1440px index.html: no horizontal overflow, all images loaded, section count valid
+1440px services.html: no horizontal overflow, all images loaded, section count valid
+1440px gallery.html: no horizontal overflow, all images loaded, section count valid
+Mobile nav and Escape; service filters and simulated query parameters; gallery filters, lightbox and keyboard; enquiry preview and recipient-free WhatsApp link; demo contacts; FAQ: PASS. No JS page errors.
+Hosted deployment and actual WhatsApp delivery not tested. No accessibility audit or real device test claimed.
